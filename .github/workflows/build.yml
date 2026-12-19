@@ -1,0 +1,12 @@
+name: Build APK
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: unzip -o "*.zip" && cd "$(dirname "$(find . -name "gradlew" | head -n 1)")" && chmod +x gradlew && ./gradlew assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Ayar-APK
+          path: "**/build/outputs/apk/debug/*.apk"
