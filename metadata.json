@@ -1,0 +1,6 @@
+{
+  "name": "أيار - Ayar",
+  "description": "ملاذك الآمن للأسرار والمذكرات مع آلة كاتبة كلاسيكية وحرق الصفحات محلياً دون اتصال.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
